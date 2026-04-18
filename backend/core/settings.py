@@ -1,0 +1,16 @@
+SECRET_KEY='dev'
+DEBUG=True
+ALLOWED_HOSTS=[]
+INSTALLED_APPS=[
+'django.contrib.contenttypes',
+'django.contrib.auth',
+'rest_framework',
+'books'
+]
+DATABASES={
+'default':{
+'ENGINE':'django.db.backends.sqlite3',
+'NAME':'db.sqlite3'
+}
+}
+ROOT_URLCONF='core.urls'

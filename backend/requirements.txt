@@ -1,0 +1,4 @@
+django
+djangorestframework
+sentence-transformers
+chromadb
